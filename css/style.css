@@ -173,6 +173,7 @@ textarea { min-height: 150px; resize: vertical; }
 [data-theme='dark'] .hero { background: #0b1719; }
 [data-theme='dark'] .impact-band { background: #16474a; }
 [data-theme='dark'] .footer { background: #0b1719; }
+[data-theme='dark'] .back-top { background: var(--teal); color: var(--paper); }
 [data-theme='dark'] .site-nav { background: var(--paper); }
 [data-theme='dark'] .btn--light { background: var(--white); color: var(--ink); }
 [data-theme='dark'] input, [data-theme='dark'] textarea, [data-theme='dark'] select { background: var(--white); color: var(--ink); border-color: var(--line); }
